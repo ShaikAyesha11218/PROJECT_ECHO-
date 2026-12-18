@@ -1,0 +1,23 @@
+# Environment and Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and SQLite sidecar files
+*.db
+*.sqlite
+*.sqlite3
+*-journal
+*-wal
+*-shm
+
+# Local uploads
+data/uploads/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
